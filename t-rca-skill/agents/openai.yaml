@@ -1,0 +1,4 @@
+interface:
+  display_name: "T-RCA-Skill"
+  short_description: "复盘问题成因与发现过程，追到最早有依据的提问机会并设计复测"
+  default_prompt: "请用 $t-rca-skill 根据我提供的材料自主复盘，说明偏差怎么发生、最早何时能察觉和怎样复核。"
